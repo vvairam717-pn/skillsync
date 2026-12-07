@@ -1,0 +1,8 @@
+{
+  "name": "SkillSync",
+  "description": "Hackathon and final-year project team command center with smart skill matching, AI task splitting, panic-mode workload rebalancing, live GitHub contribution pulse, and mentor audit links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
